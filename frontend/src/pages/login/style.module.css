@@ -1,0 +1,134 @@
+.container{
+    display: flex;
+    justify-content: center;
+    height: 90vh;
+    align-items: center;
+    background: snow;
+}
+.cardContainer {
+    height: 80vh;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 80vw;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 10px 10px 15px rgb(173, 173, 173);
+}
+
+.cardContainer_left{
+    flex: 0.6;
+    padding: 2rem;
+    text-align: center;
+}
+
+
+.cardLeft_heading {
+    font-weight: bold;
+    font-size: 1.8rem;
+}
+
+.inputField{
+    padding-inline: 1.3rem;
+    padding-block: 0.8rem;
+    outline: none;
+    border-radius: 10px;
+    border: 1px solid silver;
+    width: 100%;
+}
+
+.inputContainers{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 1.3rem;
+    max-width: 400px;
+    margin: 0 auto;
+    gap: 1.5rem;
+}
+
+.inputRow{
+    width: fit-content;
+    display: flex;
+    gap: 1.2rem;
+}
+
+.cardContainer_right{
+    flex: 0.4;
+    background-color: rgb(122, 150, 175);
+}
+
+.buttonWithOutline {
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: 12px 20px;
+    border: 2px solid rgb(122, 150, 175);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: rgb(122, 150, 175);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.buttonWithOutline:hover {
+    background-color: rgb(122, 150, 175);
+    color: white;
+}
+
+.buttonWithOutline p {
+    margin: 0; /* Removes default paragraph margin */
+    font-size: 1rem;
+}
+
+.cardContainer_right {
+    flex: 0.4;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    color: white;
+}
+
+.rightContent {
+    text-align: center;
+}
+
+.rightContent h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.rightContent p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    opacity: 0.95;
+}
+
+.outlineButton {
+    padding: 0.8rem 2rem;
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.outlineButton:hover {
+    background: white;
+    color: #4f46e5;
+}
+
+@media only screen and (max-width: 600px){
+    .cardContainer{
+        flex-direction: column;
+    }
+}
